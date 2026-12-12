@@ -1,0 +1,23 @@
+{
+  "record_date": "2026-12-09",
+  "goal": {
+    "exam": "APCS",
+    "target_level": "中級",
+    "target_year_month": "2027-01",
+    "exact_exam_date": null
+  },
+  "teaching_sessions": [
+    {
+      "date": "2026-12-09",
+      "platform": "本機、ZeroJudge",
+      "planned_questions": "ZeroJudge g276（魔王迷宮）、教師自編拆解練習題 Q1～Q10",
+      "completed_questions": "教師自編拆解練習題 Q1～Q6",
+      "pending_questions": "教師自編拆解練習題 Q7～Q10、ZeroJudge g276 完整程式撰寫及提交驗證",
+      "student_issue": "學生停課一段時間後重新復課，目前對二維陣列、迴圈、座標移動及多步驟模擬邏輯的整合應用仍不夠熟練，尚無法獨立完成較複雜的 APCS 實作題目。",
+      "teaching_note": "本堂課為學生停課一段時間後的復課課程，主要透過 ZeroJudge g276（魔王迷宮）了解學生目前的程式設計能力及解題狀況。由於學生尚未能完整完成原題並成功提交，因此後續改用教師自編教材，將原題的解題邏輯拆分為 10 道循序漸進的練習題，以加強二維陣列、迴圈、座標處理、邊界判斷及模擬演算法等相關觀念。目前已完成第 1～6 題，剩餘題目安排為課後作業。後續課程將以 2027 年 1 月 APCS 中級考試為目標，加強學生的獨立解題能力及綜合程式設計能力。",
+      "homework": "完成教師自編教材 Q7～Q10，並將各小題的解題觀念整合至 ZeroJudge g276 的完整程式中，完成後提交至 ZeroJudge 平台，確認是否取得 AC（Accepted）。",
+      "homework_status": "pending",
+      "next_class": "檢查 Q7～Q10 作業完成情況及 ZeroJudge g276 提交結果，針對尚未理解的觀念進行複習與除錯，並依據學生的實際表現安排其他 APCS 中級實作題目，以提升考試所需的解題能力及程式撰寫效率。"
+    }
+  ]
+}
