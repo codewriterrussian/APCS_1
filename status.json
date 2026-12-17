@@ -18,6 +18,19 @@
       "homework": "完成教師自編教材 Q7～Q10，並將各小題的解題觀念整合至 ZeroJudge g276 的完整程式中，完成後提交至 ZeroJudge 平台，確認是否取得 AC（Accepted）。",
       "homework_status": "pending",
       "next_class": "檢查 Q7～Q10 作業完成情況及 ZeroJudge g276 提交結果，針對尚未理解的觀念進行複習與除錯，並依據學生的實際表現安排其他 APCS 中級實作題目，以提升考試所需的解題能力及程式撰寫效率。"
-    }
+    },
+    {
+  "date": "2026-12-16",
+  "student": "張博原",
+  "platform": "本機、ZeroJudge",
+  "planned_questions": "ZeroJudge r489（航空拍照圖）、教師自編 Notebook 拆解練習題",
+  "completed_questions": "ZeroJudge g276（魔王迷宮，AC）、航空拍照圖 Notebook Q1～Q4",
+  "pending_questions": "航空拍照圖 Notebook Q5 及後續練習題、ZeroJudge r489 完整程式撰寫及提交驗證",
+  "student_issue": "學生已成功完成 ZeroJudge g276 並取得 AC。目前仍需持續加強二維陣列、矩陣旋轉、索引轉換、雙層迴圈及綜合解題能力。",
+  "teaching_note": "學生已完成前次課程安排的 ZeroJudge g276（魔王迷宮），並成功取得 AC。本堂課開始進行 ZeroJudge r489（航空拍照圖）的教學，透過教師自編 Notebook 教材，將原題拆解為循序漸進的練習題，協助學生理解二維陣列、矩陣操作、索引轉換及迴圈控制等相關觀念。目前已完成 Notebook Q1～Q4，並將 Q5～Q7 安排為課後作業。後續將持續以 2027 年 1 月 APCS 中級考試為目標，加強學生的獨立解題及綜合程式設計能力。",
+  "homework": "完成航空拍照圖 Notebook Q5～Q7，並複習本堂課所學的相關程式設計觀念。",
+  "homework_status": "pending",
+  "next_class": "檢查 Notebook Q5～Q7 的作業完成情況，針對錯誤進行講解及除錯，接續 Notebook Q8 及後續練習題，最後引導學生完成 ZeroJudge r489（航空拍照圖）的完整程式並提交驗證，目標為取得 AC。"
+}
   ]
 }
