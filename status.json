@@ -1,5 +1,5 @@
 {
-  "record_date": "2026-12-09",
+  "record_date": "2026-12-23",
   "goal": {
     "exam": "APCS",
     "target_level": "中級",
@@ -31,6 +31,19 @@
   "homework": "完成航空拍照圖 Notebook Q5～Q7，並複習本堂課所學的相關程式設計觀念。",
   "homework_status": "pending",
   "next_class": "檢查 Notebook Q5～Q7 的作業完成情況，針對錯誤進行講解及除錯，接續 Notebook Q8 及後續練習題，最後引導學生完成 ZeroJudge r489（航空拍照圖）的完整程式並提交驗證，目標為取得 AC。"
-}
+},
+    {
+      "date": "2026-12-23",
+      "student": "張博原",
+      "platform": "本機、APCS 教師版 Notebook",
+      "planned_questions": "APCS 2026 年 11 月中級第 2 題（連線計分）、第 3 題（轉動迷宮）",
+      "completed_questions": "本堂練習兩題，完成多次程式撰寫與修正；尚未確認正式評測 AC",
+      "pending_questions": "兩題完整程式的最終測試及提交驗證",
+      "student_issue": "基本解題邏輯良好，仍需注意邊界條件、操作索引範圍、搜尋座標與變數初始化的位置。",
+      "teaching_note": "學生能自行建立二維陣列、方向控制與巢狀迴圈的解題架構，並逐步修正程式。建議遇到程式碼過長或相似分支過多時，思考如何利用迴圈整合重複邏輯，減少錯誤並提升撰寫效率。",
+      "homework": "未明確指定；建議複習兩題完整解法及邊界測試。",
+      "homework_status": "not_specified",
+      "next_class": "建議檢查兩題最終解法與測試結果，持續加強邊界判斷及迴圈整合。"
+    }
   ]
 }
